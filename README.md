@@ -3,9 +3,9 @@ Codes for processing audio WAV files to create feature vectors and spectrograms,
 
 We have been exploring the use of voice features and spectrograms collected from people with Persistent Spinal Pain Syndrome (PSPS) and controls to correctly classify between PSPS and controls. This work is described in the following manuscript:
 
-Rahmatallah Y, Kemp AS, Iyer A, Wilkerson C, Shegena EA, Petersen E, Tobey-Moore L. Machine learning approaches for the identification of pain from telephone voice samples of patients diagnosed with Persistent Spinal Pain Syndrome. Submitted to Scientific Reports (October, 2026) at currently under revision. 
+Rahmatallah Y, Kemp AS, Iyer A, Wilkerson C, Shegena EA, Petersen E, Tobey-Moore L. Machine learning approaches for the identification of pain from telephone voice samples of patients diagnosed with Persistent Spinal Pain Syndrome. Submitted to Scientific Reports (December, 2026) - pending review. 
 
-Feature vectors and spectrogram images were produced from voice recordings of study participants who enunciate the sustained vowels /a/ (ah), /i/ (ee), and /u/ (oo). Participant voice recordings are available from figshare as “Voice Samples for Patients with Persistent Spinal Pain Syndrome and controls”, #paste DOI here#. Recordings from participants were collected under the University of Arkansas for Medical Sciences (UAMS) Institutional IRB #297377. 
+Feature vectors and spectrogram images were produced from voice recordings of study participants who enunciate the sustained vowels /a/ (ah), /i/ (ee), and /u/ (oo). Participant voice recordings are available as wav files under the "data" subdirectory of the current repository. Recordings from participants were collected under the University of Arkansas for Medical Sciences (UAMS) Institutional IRB #297377, which has authorized the sharing of these data for research purposes. 
 
 This repository provides the following R codes:
 1.	Calculate_SpectralFeatures.R: Calculate mean and standard deviation summary feature vectors for 4 types of spectral features: Linear prediction coding coefficients (LPC), log-area ratio coefficients (LAR), Cepstral coefficients (Cep), and mel-frequency cepstral coefficients (MFCC).
